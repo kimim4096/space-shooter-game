@@ -1,0 +1,13 @@
+# Dependencies
+node_modules/
+
+# Full source art pack. The sprites the game uses are copied into assets/.
+Legacy Collection/
+
+# macOS
+.DS_Store
+
+# Logs and local secrets
+*.log
+.env
+.env.*
